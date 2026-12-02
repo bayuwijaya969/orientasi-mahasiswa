@@ -36,4 +36,3 @@ Proyek ini merupakan situs web statis yang berfungsi sebagai portal informasi da
 - CSS → Mengatur desain dan warna tampilan
 - JavaScript → Mengelola interaksi pengguna
 - LocalStorage → Menyimpan data peserta di perangkat pengguna
--
