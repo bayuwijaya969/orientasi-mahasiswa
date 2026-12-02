@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Orientasi Mahasiswa 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>🎓 Portal Orientasi Mahasiswa</h1>
+  </div>
+
+  <div class="container">
+
+    <!-- LANGKAH 1 -->
+    <div class="card langkah aktif" id="langkah1">
+      <div class="step-label">LANGKAH 1 / 4</div>
+      <h2>📌 Tentang Kegiatan Orientasi Mahasiswa Baru</h2>
+      
+      <p><strong>Nama Kegiatan:</strong> Pengenalan Kehidupan Kampus bagi Mahasiswa Baru</p>
+      <p><strong>Tanggal Pelaksanaan:</strong> 14, 15, dan 16 September 2026</p>
+      <p><strong>Waktu:</strong> Pukul 08.00 hingga 16.30 WITA</p>
+      <p><strong>Lokasi:</strong> Aula Utama Kampus, Gedung Akademik, dan Laboratorium Terpadu</p>
+      
+      <h3>📖 Deskripsi Kegiatan</h3>
+      <p>Kegiatan ini diselenggarakan setiap tahun untuk memperkenalkan mahasiswa baru dengan lingkungan kampus. Selama tiga hari, peserta akan mempelajari sistem perkuliahan, hak dan kewajiban mahasiswa, fasilitas kampus, serta membangun kebersamaan dengan teman-teman baru dari berbagai program studi.</p>
+      
+      <h3>🎯 Tujuan Kegiatan</h3>
+      <ul>
+        <li>Mengenalkan aturan dan tata tertib akademik</li>
+        <li>Memberikan pemahaman tentang fasilitas dan layanan kampus</li>
+        <li>Membangun silaturahmi antar mahasiswa baru</li>
+        <li>Membantu adaptasi kehidupan perkuliahan</li>
+      </ul>
+      
+      <div class="tombol-nav">
+        <button class="btn-mati" disabled>⬅ Sebelumnya</button>
+        <button class="btn-selanjutnya" onclick="pindahLangkah(2)">Selanjutnya ➡</button>
+      </div>
+    </div>
+
+    <!-- LANGKAH 2 -->
+    <div class="card langkah" id="langkah2">
+      <div class="step-label">LANGKAH 2 / 4</div>
+      <h2>📅 Jadwal & Pembagian Kelompok Sesi</h2>
+      <table>
+        <tr><th>Kelompok</th><th>Hari & Waktu</th><th>Tempat</th><th>Materi</th></tr>
+        <tr>
+          <td>A</td>
+          <td>Senin, 14 Sept<br>08.00 – 11.30</td>
+          <td>Aula Utama</td>
+          <td>Pengenalan sistem perkuliahan</td>
+        </tr>
+        <tr>
+          <td>B</td>
+          <td>Senin, 14 Sept<br>13.00 – 16.30</td>
+          <td>Gedung B</td>
+          <td>Pengenalan organisasi mahasiswa</td>
+        </tr>
+        <tr>
+          <td>C</td>
+          <td>Selasa, 15 Sept<br>08.30 – 12.00</td>
+          <td>Lab Terpadu</td>
+          <td>Literasi digital & fasilitas kampus</td>
+        </tr>
+      </table>
+      <p style="margin-top:10px; color:#666; font-size:0.9rem;">💡 Pilih satu sesi yang sesuai dengan waktu Anda</p>
+      
+      <div class="tombol-nav">
+        <button onclick="pindahLangkah(1)">⬅ Sebelumnya</button>
+        <button class="btn-selanjutnya" onclick="pindahLangkah(3)">Selanjutnya ➡</button>
+      </div>
+    </div>
+
+    <!-- LANGKAH 3 -->
+    <div class="card langkah" id="langkah3">
+      <div class="step-label">LANGKAH 3 / 4</div>
+      <h2>📝 Isi Formulir Pendaftaran</h2>
+      <form id="formulir">
+        <label>1. Nama Lengkap</label>
+        <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+
+        <label>2. Nomor Induk Mahasiswa (NIM)</label>
+        <input type="text" id="nim" placeholder="Contoh: 250040017" required>
+
+        <label>3. Program Studi</label>
+        <select id="prodi" required>
+          <option value="">-- Pilih Program Studi --</option>
+          <option>Teknologi Informasi</option>
+          <option>Sistem Informasi</option>
+          <option>Sistem Komputer</option>
+          <option>Bisnis Digital</option>
+          <option>Manajemen Informatika</option>
+        </select>
+
+        <label>4. Pilih Kelompok Sesi</label>
+        <select id="sesi" required>
+          <option value="">-- Pilih Sesi --</option>
+          <option>Sesi A — Senin Pagi</option>
+          <option>Sesi B — Senin Siang</option>
+          <option>Sesi C — Selasa Pagi</option>
+        </select>
+
+        <button type="submit">✅ Kirim Pendaftaran</button>
+      </form>
+      <div id="pesan"></div>
+      
+      <div class="tombol-nav">
+        <button onclick="pindahLangkah(2)">⬅ Sebelumnya</button>
+        <button class="btn-selanjutnya" onclick="pindahLangkah(4)">Selanjutnya ➡</button>
+      </div>
+    </div>
+
+    <!-- LANGKAH 4 -->
+    <div class="card langkah" id="langkah4">
+      <div class="step-label">LANGKAH 4 / 4</div>
+      <h2>👥 Daftar Peserta & Cek Status</h2>
+      
+      <h3>📋 Daftar Peserta Terdaftar</h3>
+      <div id="hasil">
+        <p style="color:#888; font-style:italic;">Belum ada peserta. Jadilah yang pertama!</p>
+      </div>
+      
+      <hr style="margin: 20px 0; border: 1px dashed #ddd;">
+      
+      <h3>🔍 Cek Status Pendaftaran</h3>
+      <p>Masukkan NIM Anda untuk melihat informasi sesi yang telah dipilih:</p>
+      
+      <div id="halamanCek">
+        <form id="formCek">
+          <label>Masukkan NIM Anda:</label>
+          <input type="text" id="cekNIM" placeholder="Contoh: 250040017">
+          <button type="submit" class="btn-secondary">🔍 Cek Status</button>
+        </form>
+      </div>
+
+      <div id="halamanStatus" style="display:none;">
+        <div class="sukses-box">
+          <h3>✅ Terdaftar!</h3>
+          <p><strong>Nama:</strong> <span id="infoNama"></span></p>
+          <p><strong>NIM:</strong> <span id="infoNIM"></span></p>
+          <p><strong>Program Studi:</strong> <span id="infoProdi"></span></p>
+          <p><strong>Kelompok Sesi:</strong> <span id="infoSesi"></span></p>
+          <p style="margin-top:15px; font-size:0.9rem; color:#666;">📅 Harap datang 15 menit sebelum sesi dimulai</p>
+        </div>
+        <button type="button" onclick="tutupStatus()" class="btn-keluar">Tutup</button>
+      </div>
+      
+      <div class="tombol-nav">
+        <button onclick="pindahLangkah(3)">⬅ Sebelumnya</button>
+        <button class="btn-mati" disabled>✅ Selesai</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <p>🎉 Semangat mengikuti kegiatan Orientasi Mahasiswa Baru 2026!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

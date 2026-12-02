@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #e8f4f8;
+  line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+/* KOTAK UTAMA */
+.container {
+  max-width: 750px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* LANGKAH - SEMUA TERSEMBUNYI KECUALI YANG AKTIF */
+.langkah {
+  display: none;
+}
+
+.langkah.aktif {
+  display: block;
+}
+
+/* LABEL LANGKAH */
+.step-label {
+  display: inline-block;
+  background: #3b82f6;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 15px;
+  margin-bottom: 12px;
+}
+
+/* KARTU */
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  border-left: 5px solid #3b82f6;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.card h3 {
+  color: #374151;
+  margin: 18px 0 8px;
+  font-size: 1.05rem;
+}
+
+.card p, .card ul {
+  color: #4b5563;
+  margin-bottom: 10px;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.card li {
+  margin-bottom: 5px;
+}
+
+/* TABEL */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background: #3b82f6;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px;
+}
+
+tr:nth-child(even) {
+  background: #eff6ff;
+}
+
+/* FORM */
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #1e3a8a;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 11px;
+  border: 2px solid #bfdbfe;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+button {
+  background: #f59e0b;
+  color: #1e293b;
+  border: none;
+  margin-top: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #d97706;
+}
+
+.btn-secondary {
+  background: #10b981;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #059669;
+}
+
+.btn-keluar {
+  background: #6b7280;
+  color: white;
+}
+
+.btn-keluar:hover {
+  background: #4b5563;
+}
+
+.btn-mati {
+  background: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.btn-mati:disabled {
+  opacity: 1;
+}
+
+/* TOMBOL NAVIGASI */
+.tombol-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.tombol-nav button {
+  width: auto;
+  padding: 10px 20px;
+  margin-top: 0;
+}
+
+.berhasil {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 6px;
+}
+
+.sukses-box {
+  background: #f0f9ff;
+  border-left: 4px solid #10b981;
+  padding: 20px;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+/* FOOTER */
+.footer {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
